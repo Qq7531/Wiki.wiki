@@ -1,4 +1,4 @@
-[2022-12-2更新](https://github.com/seyuav/seyuav.site/wiki/%E8%89%B2%E6%AC%B2av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83#2022-12-2%E6%9B%B4%E6%96%B0)
+[2022-12-2更新](https://github.com/Qq7531/Wiki/wiki/%E5%88%9D%E7%88%B1av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83)
 [請收藏本頁面鏈接](https://github.com/seyuav/seyuav.site/wiki/%E8%89%B2%E6%AC%B2av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83#%E8%AB%8B%E6%94%B6%E8%97%8F%E6%9C%AC%E9%A0%81%E9%9D%A2%E9%8F%88%E6%8E%A5)
 [最新发布地址：](https://github.com/seyuav/seyuav.site/wiki/%E8%89%B2%E6%AC%B2av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83#%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%E5%9C%B0%E5%9D%80)
 seyuavfb10.com ~ seyuavfb25.com
