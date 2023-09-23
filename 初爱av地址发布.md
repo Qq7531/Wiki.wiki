@@ -2,10 +2,10 @@
 
 ***
 
-[2022-12-2更新](https://github.com/Qq7531/Wiki/wiki/%E5%88%9D%E7%88%B1av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83)
+[2023-09-02更新](https://github.com/Qq7531/Wiki/wiki/%E5%88%9D%E7%88%B1av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83)
 [請收藏本頁面鏈接](https://github.com/Qq7531/Wiki/wiki/%E5%88%9D%E7%88%B1av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83)
 [最新发布地址：](https://github.com/Qq7531/Wiki/wiki/%E5%88%9D%E7%88%B1av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83)
-chuaiav1.com ~ chuaiav30.com
+chuaiav1.com ~ chuaiav10.com
 
 [最新地址：](https://github.com/Qq7531/Wiki/wiki/%E5%88%9D%E7%88%B1av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83)
 http://chuaiav1.com
@@ -25,7 +25,7 @@ http://chuaiav4.com
 
 ***
 
-[我們的曆史網址：](https://github.com/Qq7531/Wiki/wiki/%E5%88%9D%E7%88%B1av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83)[查看历史网址](https://github.com/seyuav/seyuav.site/wiki/%E8%89%B2%E6%AC%B2av%E4%BD%BF%E7%94%A8%E8%BF%87%E7%9A%84%E7%BD%91%E5%9D%80) 
+[我們的曆史網址：](https://github.com/Qq7531/Wiki/wiki/%E5%88%9D%E7%88%B1av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83)[查看历史网址](https://github.com/Qq7531/Wiki/wiki/%E5%88%9D%E7%88%B1av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83) 
 
 ***
 
