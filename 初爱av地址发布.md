@@ -20,7 +20,7 @@ http://chuaiav3.com
 http://chuaiav4.com
 
 [永久地址：](https://github.com/Qq7531/Wiki/wiki/%E5%88%9D%E7%88%B1av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83)http://chuaiav1.com 
-[历史地址：](https://github.com/seyuav/seyuav.site/wiki/%E8%89%B2%E6%AC%B2av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83#%E5%8E%86%E5%8F%B2%E5%9C%B0%E5%9D%80httpsy349com)http://chuaiav1.com
+[历史地址：](https://github.com/Qq7531/Wiki/wiki/%E5%88%9D%E7%88%B1av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83httpsy349com)http://chuaiav1.com
 [如果不能訪問，请查看備用地址↑↑↑↑或者曆史網址](https://github.com/Qq7531/Wiki/wiki/%E5%88%9D%E7%88%B1av%E5%9C%B0%E5%9D%80%E5%8F%91%E5%B8%83)
 
 ***
